@@ -1,0 +1,4 @@
+data/
+*.pt
+wandb/
+__pycache__/
